@@ -1,0 +1,19 @@
+# Your documents and the index built from them never go to Git
+docs/
+index.db
+*.db-journal
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments and secrets
+.venv/
+.env
+.env.*
+
+# Editors and operating system files
+.vscode/
+.idea/
+*.swp
+.DS_Store
